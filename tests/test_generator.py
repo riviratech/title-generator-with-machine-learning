@@ -5,7 +5,7 @@ Run tests with:
     python -m pytest tests/
     python -m pytest tests/ -v    (verbose output)
 
-KKR GenAI Innovations | https://kkrgenaiinnovations.com/
+Rivira Tech | https://riviratech.com/
 """
 
 import os

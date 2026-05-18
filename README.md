@@ -1,20 +1,13 @@
 # Title Generator with Machine Learning
 
 <p align="center">
-  <img src="https://kkrgenaiinnovations.com/wp-content/uploads/2024/06/site-logo.png" alt="KKR GenAI Innovations Logo" width="200"/>
+  <strong>Built by <a href="https://riviratech.com/">Rivira Tech</a></strong><br/>
+  Become an AI Engineer. Build Real-World AI Products.
 </p>
 
 <p align="center">
-  <strong>Built by <a href="https://kkrgenaiinnovations.com/">KKR GenAI Innovations</a></strong><br/>
-  Empowering Tomorrow through AI-Powered Learning
-</p>
-
-<p align="center">
-  <a href="https://x.com/kkr_genai_">Twitter</a> •
-  <a href="https://www.facebook.com/kkrgenaiinnovations">Facebook</a> •
-  <a href="https://www.instagram.com/kkrgenaiinnovations/">Instagram</a> •
-  <a href="https://www.linkedin.com/company/kkr-genai-innovations/about/">LinkedIn</a> •
-  WhatsApp: +1 470-861-6312
+  <a href="https://www.facebook.com/profile.php?id=61567592455737">Facebook</a> •
+  <a href="https://www.instagram.com/rivira_technology/">Instagram</a>
 </p>
 
 ---
@@ -257,24 +250,21 @@ A: Basic mode uses TF-IDF + Random Forest (fast, simple, no GPU needed). Advance
 
 ---
 
-## About KKR GenAI Innovations
+## About Rivira Tech
 
-**KKR GenAI Innovations** is a global IT solutions provider specializing in AI-powered innovations and digital transformation. We offer training programs for students, professionals, and kids — making AI education accessible to everyone.
+**Rivira Tech** is a hands-on AI training platform that helps students and working professionals transition into high-paying careers in AI and Data Science. We offer real-world projects, mentorship, and placement support across Generative AI, LLMs, Machine Learning, and more.
 
-- Website: [https://kkrgenaiinnovations.com/](https://kkrgenaiinnovations.com/)
-- Email: info@kkrgenaiinnovations.com
-- Twitter: [@kkr_genai_](https://x.com/kkr_genai_)
-- Facebook: [kkrgenaiinnovations](https://www.facebook.com/kkrgenaiinnovations)
-- Instagram: [@kkrgenaiinnovations](https://www.instagram.com/kkrgenaiinnovations/)
-- LinkedIn: [KKR GenAI Innovations](https://www.linkedin.com/company/kkr-genai-innovations/about/)
-- WhatsApp: +1 470-861-6312
+- Website: [https://riviratech.com/](https://riviratech.com/)
+- Facebook: [Rivira Tech](https://www.facebook.com/profile.php?id=61567592455737)
+- Instagram: [@rivira_technology](https://www.instagram.com/rivira_technology/)
+- Phone: +91 7207301237
 
 ---
 
 ## License
 
-This project is created for educational purposes by **KKR GenAI Innovations**.
+This project is created for educational purposes by **Rivira Tech**.
 
 ---
 
-<p align="center">Made with by <a href="https://kkrgenaiinnovations.com/">KKR GenAI Innovations</a> — Empowering Tomorrow</p>
+<p align="center">Made with by <a href="https://riviratech.com/">Rivira Tech</a> — Become an AI Engineer. Build Real-World AI Products.</p>

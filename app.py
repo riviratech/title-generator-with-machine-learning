@@ -6,7 +6,7 @@ Launch with:
 
 Then open: http://localhost:8501
 
-KKR GenAI Innovations | https://kkrgenaiinnovations.com/
+Rivira Tech | https://riviratech.com/
 """
 
 import os
@@ -20,7 +20,7 @@ from src.model import BasicTitleGenerator
 
 # ── Page configuration ───────────────────────────────────────────────────────
 st.set_page_config(
-    page_title="Title Generator | KKR GenAI Innovations",
+    page_title="Title Generator | Rivira Tech",
     page_icon="📰",
     layout="centered",
     initial_sidebar_state="expanded",
@@ -97,15 +97,11 @@ def load_model():
 
 # ── Sidebar ───────────────────────────────────────────────────────────────────
 with st.sidebar:
-    st.image(
-        "https://kkrgenaiinnovations.com/wp-content/uploads/2024/06/site-logo.png",
-        width=180,
-    )
     st.markdown("### About")
     st.markdown(
         "This tool uses **Machine Learning** to automatically "
         "generate article titles from your text.\n\n"
-        "Built by [KKR GenAI Innovations](https://kkrgenaiinnovations.com/)"
+        "Built by [Rivira Tech](https://riviratech.com/)"
     )
     st.divider()
 
@@ -123,11 +119,10 @@ with st.sidebar:
 
     st.markdown("### Contact Us")
     st.markdown(
-        "- [Website](https://kkrgenaiinnovations.com/)\n"
-        "- [Twitter](https://x.com/kkr_genai_)\n"
-        "- [LinkedIn](https://www.linkedin.com/company/kkr-genai-innovations/about/)\n"
-        "- [Instagram](https://www.instagram.com/kkrgenaiinnovations/)\n"
-        "- WhatsApp: +1 470-861-6312"
+        "- [Website](https://riviratech.com/)\n"
+        "- [Facebook](https://www.facebook.com/profile.php?id=61567592455737)\n"
+        "- [Instagram](https://www.instagram.com/rivira_technology/)\n"
+        "- Phone: +91 7207301237"
     )
 
 
@@ -220,10 +215,9 @@ st.markdown(
     """
     <div class="footer">
         Made with ❤️ by
-        <a href="https://kkrgenaiinnovations.com/" target="_blank">KKR GenAI Innovations</a>
-        — Empowering Tomorrow<br/>
-        📧 info@kkrgenaiinnovations.com &nbsp;|&nbsp;
-        📱 +1 470-861-6312
+        <a href="https://riviratech.com/" target="_blank">Rivira Tech</a>
+        — Become an AI Engineer. Build Real-World AI Products.<br/>
+        📱 +91 7207301237
     </div>
     """,
     unsafe_allow_html=True,

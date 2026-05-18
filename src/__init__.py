@@ -1,2 +1,2 @@
-# KKR GenAI Innovations — Title Generator Package
-# https://kkrgenaiinnovations.com/
+# Rivira Tech — Title Generator Package
+# https://riviratech.com/

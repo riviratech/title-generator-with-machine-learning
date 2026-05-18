@@ -6,7 +6,7 @@ Usage:
     python src/train.py --data data/sample_articles.csv
     python src/train.py --data data/sample_articles.csv --output my_model.pkl
 
-KKR GenAI Innovations | https://kkrgenaiinnovations.com/
+Rivira Tech | https://riviratech.com/
 """
 
 import os
@@ -49,8 +49,8 @@ def parse_args():
 
 def main():
     print("=" * 60)
-    print("  KKR GenAI Innovations — Title Generator")
-    print("  https://kkrgenaiinnovations.com/")
+    print("  Rivira Tech — Title Generator")
+    print("  https://riviratech.com/")
     print("=" * 60)
 
     args = parse_args()

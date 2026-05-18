@@ -10,7 +10,7 @@ This script:
 Run this first to see the project working:
     python run_example.py
 
-KKR GenAI Innovations | https://kkrgenaiinnovations.com/
+Rivira Tech | https://riviratech.com/
 """
 
 import os
@@ -24,8 +24,8 @@ from src.model import BasicTitleGenerator
 
 BANNER = """
 ╔══════════════════════════════════════════════════════════════╗
-║        KKR GenAI Innovations — Title Generator Demo         ║
-║            https://kkrgenaiinnovations.com/                 ║
+║           Rivira Tech — Title Generator Demo                ║
+║                  https://riviratech.com/                    ║
 ╚══════════════════════════════════════════════════════════════╝
 """
 
@@ -138,8 +138,8 @@ def main():
     print("  1. Train on your own data:  python src/train.py --data your_data.csv")
     print("  2. Generate a custom title: python src/generate.py --text \"Your text\"")
     print("  3. Launch the web app:      streamlit run app.py")
-    print("\nLearn more at https://kkrgenaiinnovations.com/")
-    print("WhatsApp us at +1 470-861-6312 for help!\n")
+    print("\nLearn more at https://riviratech.com/")
+    print("Call us at +91 7207301237 for help!\n")
 
 
 if __name__ == "__main__":

@@ -11,7 +11,7 @@ ROUGE-L: Longest matching sequence
 Score range: 0.0 (no match) to 1.0 (perfect match)
 A score of 0.5+ is generally considered good.
 
-KKR GenAI Innovations | https://kkrgenaiinnovations.com/
+Rivira Tech | https://riviratech.com/
 """
 
 import sys

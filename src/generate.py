@@ -6,7 +6,7 @@ Usage:
     python src/generate.py --text "Your article text here" --mode advanced
     python src/generate.py --file path/to/article.txt
 
-KKR GenAI Innovations | https://kkrgenaiinnovations.com/
+Rivira Tech | https://riviratech.com/
 """
 
 import os
@@ -65,7 +65,7 @@ def print_results(results: list, mode: str):
             print(f"  {i}. {title}")
     print("=" * 55)
     print(f"  Mode: {mode}")
-    print(f"  KKR GenAI Innovations | https://kkrgenaiinnovations.com/")
+    print(f"  Rivira Tech | https://riviratech.com/")
     print("=" * 55 + "\n")
 
 

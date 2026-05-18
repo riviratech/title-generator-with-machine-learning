@@ -1,7 +1,7 @@
 """
 preprocess.py — Clean and prepare text data for the title generator.
 
-KKR GenAI Innovations | https://kkrgenaiinnovations.com/
+Rivira Tech | https://riviratech.com/
 """
 
 import re

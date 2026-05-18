@@ -5,7 +5,7 @@ Two approaches:
   1. BasicTitleGenerator  — TF-IDF + cosine similarity (simple, fast, no GPU)
   2. AdvancedTitleGenerator — T5 transformer (smarter, needs more memory)
 
-KKR GenAI Innovations | https://kkrgenaiinnovations.com/
+Rivira Tech | https://riviratech.com/
 """
 
 import os
